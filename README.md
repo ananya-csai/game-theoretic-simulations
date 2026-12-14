@@ -12,7 +12,7 @@
 
 <img src="assets/slide_title.png" width="720" alt="Title slide of the project presentation">
 
-📄 [Report (PDF)](docs/Project_Report.pdf) · 📊 [Slides (PDF)](docs/Presentation.pdf) · 🖥️ [Dashboard](#️-interactive-dashboard) · ✅ [Tests](#-testing)
+📄 [Report (PDF)](docs/Project_Report.pdf) · 📊 [Slides (PDF)](docs/Presentation.pdf) · 🖥️ [Dashboard](#dashboard) · ✅ [Tests](#tests)
 
 </div>
 
@@ -35,7 +35,7 @@ Every rupee a firm spends on ads is worth more or less depending on what its riv
 | 4 | **Bidding dynamics**: how bids move over time | Best-response dynamics, balanced bidding | First-price bidding never settles (**saw-tooth war**); GSP converges in **20 / 20** runs |
 | 5 | **Display-ad auctions**: real-time bidding | Bayesian Nash equilibrium, revenue equivalence, optimal reserve | Best bid = **(n−1)/n** of value; a reserve of **0.5** adds **+25%** revenue |
 
-Every result matches the published theory it is tested against ([see tests](#-testing)).
+Every result matches the published theory it is tested against ([see tests](#tests)).
 
 ## 🚀 Quick start
 
@@ -112,6 +112,8 @@ Reciprocal strategies beat "Always High" in a 200-month round-robin tournament.
 </p>
 </details>
 
+<a id="dashboard"></a>
+
 ## 🖥️ Interactive dashboard
 
 `streamlit run app.py` opens one page per model, and every slider re-solves the game live.
@@ -129,9 +131,11 @@ Reciprocal strategies beat "Always High" in a 200-month round-robin tournament.
 | <img src="assets/dashboard/keyword_auctions.png" alt="Keyword auctions page"> | <img src="assets/dashboard/bidding_dynamics.png" alt="Bidding dynamics page"> |
 | **Keyword auctions**: GSP vs VCG vs GFP, with automatic deviation checks | **Bidding dynamics**: the first-price saw-tooth and GSP convergence |
 | <img src="assets/dashboard/display_auctions.png" alt="Display auctions page"> | <img src="assets/dashboard/overview.png" alt="Overview page"> |
-| **Display auctions**: bid shading, reserve price, revenue equivalence | **Overview**: all five models on one page |
+| **Display auctions**: bid shading, reserve price, revenue equivalence | **Home page**: a short guide to each model |
 
 </details>
+
+<a id="tests"></a>
 
 ## ✅ Testing
 
